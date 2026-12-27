@@ -5,6 +5,8 @@ SwitchBot ロックを、**ハブなしで** Android のホーム画面から施
 SwitchBot 公式のウィジェットはサーバーを経由して鍵を動かすため、ハブが無いと使えません。このアプリは、スマホから Bluetooth で鍵を直接動かします。アプリを開かずに、ホーム画面のボタンだけで操作できます。
 
 > SwitchBot 公式のアプリではありません。公開されていない通信仕様を使っているため、SwitchBot 側の変更で動かなくなることがあります。
+>
+> 無保証です。施錠の失敗や閉め出しなどが起きても責任を負えません。自己責任で使い、物理的な鍵など、ほかの開け方も用意しておいてください。
 
 ## 必要なもの
 
@@ -96,3 +98,7 @@ ktlint 'app/src/**/*.kt' '*.kts' 'app/*.kts'
 | `Permissions.kt` | Bluetooth の許可の確認 |
 
 通信仕様は [pySwitchbot](https://github.com/sblibs/pySwitchbot)（MIT License）を参考にしました。暗号の単体テストの期待値も、pySwitchbot に同じ入力を与えて得た値です。
+
+## ライセンス
+
+[MIT License](LICENSE)
