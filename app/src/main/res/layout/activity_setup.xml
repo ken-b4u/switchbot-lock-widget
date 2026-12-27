@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="16dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/app_name"
+            android:textColor="@color/text"
+            android:textSize="24sp" />
+
+        <LinearLayout
+            android:id="@+id/login_card"
+            style="@style/Card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/setup_title"
+                android:textColor="@color/text"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/setup_description"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/email"
+                style="@style/Field"
+                android:autofillHints="emailAddress"
+                android:hint="@string/setup_email"
+                android:inputType="textEmailAddress" />
+
+            <EditText
+                android:id="@+id/password"
+                style="@style/Field"
+                android:autofillHints="password"
+                android:hint="@string/setup_password"
+                android:inputType="textPassword" />
+
+            <Button
+                android:id="@+id/login"
+                style="@style/ActionButton.Primary"
+                android:text="@string/setup_login" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lock_card"
+            style="@style/Card"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/lock_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_device"
+                android:drawablePadding="12dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center_vertical"
+                android:textColor="@color/text"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/add_widget"
+                style="@style/ActionButton.Primary"
+                android:text="@string/setup_add_widget" />
+
+            <Button
+                android:id="@+id/test"
+                style="@style/ActionButton"
+                android:text="@string/setup_test" />
+
+            <Button
+                android:id="@+id/unregister"
+                style="@style/ActionButton"
+                android:text="@string/setup_unregister" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

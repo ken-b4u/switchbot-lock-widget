@@ -1,0 +1,12 @@
+[versions]
+androidGradlePlugin = "9.5.1"
+junit = "4.13.2"
+json = "20240303"
+
+[libraries]
+junit = { module = "junit:junit", version.ref = "junit" }
+# 単体テストで android.jar の空実装の代わりに使う org.json
+json = { module = "org.json:json", version.ref = "json" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }

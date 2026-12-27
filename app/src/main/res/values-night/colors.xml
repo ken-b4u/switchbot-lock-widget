@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen">#111823</color>
+    <color name="surface">#263242</color>
+    <color name="surface_clear">#00263242</color>
+    <color name="text">#DADDDF</color>
+    <color name="text_secondary">#9AA3AE</color>
+    <color name="button_border">#1AFFFFFF</color>
+</resources>

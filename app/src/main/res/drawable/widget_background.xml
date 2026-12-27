@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 上端の左右に色を薄く乗せ、下に向かって地の色に溶かす -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/card" />
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:endColor="@color/tint_cool"
+                android:startColor="@color/tint_warm" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/surface"
+                android:startColor="@color/surface_clear" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+</layer-list>

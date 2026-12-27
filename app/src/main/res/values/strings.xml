@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">鍵ウィジェット</string>
+    <string name="widget_label">鍵の施錠・解錠</string>
+    <string name="widget_description">Bluetooth で SwitchBot ロックを直接動かします</string>
+    <string name="widget_sample_name">玄関</string>
+    <string name="widget_not_registered">タップして鍵を登録</string>
+    <string name="widget_confirm_unlock">もう一度押すと解錠</string>
+    <string name="action_lock">施錠</string>
+    <string name="action_unlock">解錠</string>
+    <string name="setup_title">鍵を登録</string>
+    <string name="setup_description">SwitchBot のアカウントでログインし、鍵との通信に使う暗号鍵を受け取ります。鍵の近くで行ってください。メールアドレスとパスワードは SwitchBot のサーバーにだけ送り、保存しません。</string>
+    <string name="setup_email">メールアドレス</string>
+    <string name="setup_password">パスワード</string>
+    <string name="setup_login">ログインして登録</string>
+    <string name="setup_empty">メールアドレスとパスワードを入力してください</string>
+    <string name="setup_permission">鍵とつなぐために「付近のデバイス」を許可し、もう一度押してください</string>
+    <string name="setup_logging_in">ログインしています…</string>
+    <string name="setup_searching">鍵を探しています…</string>
+    <string name="setup_connecting">鍵につないでいます…</string>
+    <string name="setup_no_lock">対応しているロックがアカウントにありません</string>
+    <string name="setup_choose">使う鍵を選択</string>
+    <string name="setup_registered">登録しました（%1$s）</string>
+    <string name="setup_connected">つながりました（%1$s）</string>
+    <string name="setup_test">状態を確認</string>
+    <string name="setup_add_widget">ホーム画面に追加</string>
+    <string name="setup_pin_unsupported">このホーム画面では自動で追加できません。ホーム画面を長押しして、ウィジェットの一覧から追加してください</string>
+    <string name="setup_unregister">登録を消す</string>
+    <string name="setup_unregister_confirm">この端末から鍵の登録を消します。鍵と SwitchBot アプリの設定は変わりません。</string>
+    <string name="status_locked">施錠中</string>
+    <string name="status_unlocked">解錠中</string>
+    <string name="status_other">動作中、または途中で止まっています</string>
+    <string name="error_permission">「付近のデバイス」の許可がありません。鍵ウィジェットを開いて許可してください</string>
+    <string name="error_unexpected">失敗しました。もう一度お試しください</string>
+    <string name="notification_channel">鍵の操作</string>
+    <string name="notification_title">鍵を操作しています</string>
+</resources>
